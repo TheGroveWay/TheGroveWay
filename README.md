@@ -28,6 +28,12 @@ A full-stack application for organizing job applications and preparing tailored 
 
 An education technology project exploring school administration, attendance, grades and communication. Currently in development.
 
+### [AI Assistant Engineering Blueprint](https://github.com/TheGroveWay/ai-assistant-engineering-blueprint)
+
+A self-directed, simulated technical project leadership case study exploring the planning and architecture of a local-first AI assistant. The proposed engineering handover covers requirements, RAG, memory, agent orchestration, tool permissions, architecture diagrams, API contracts, security, evaluation and Agile delivery planning.
+
+**Status:** Research and design; implementation and model evaluation are planned.
+
 ## Professional experience
 
 - **Systems Analyst Co-op** — Enterprise business platforms, Azure DevOps tracking, software testing and data migration support.
@@ -36,7 +42,7 @@ An education technology project exploring school administration, attendance, gra
 ## Currently exploring
 
 - Data engineering and integration
-- AI agent development
+- AI assistant architecture, agent engineering and evaluation
 - Cloud application architecture
 - Scalable full-stack solutions
 
