@@ -1,16 +1,47 @@
-## Hi there 👋
+<div align="center">
+  <img src="assets/banner.svg" alt="Christann Groves — Engineering solutions. Building with purpose." width="100%" />
+</div>
 
-<!--
-**TheGroveWay/TheGroveWay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+I'm Christann, a Software Engineering Technology student at Centennial College and a multidisciplinary technology professional based in Canada. I bring together full-stack development, enterprise systems, data and quality assurance to build practical solutions for real problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My long-term ambition is to expand access to STEM education in underserved Jamaican communities.
+
+## What I work with
+
+| Discipline | Technologies |
+| --- | --- |
+| Software engineering | JavaScript, React, Node.js, Express, Java, C#, Python, Kotlin |
+| Data & databases | SQL, SQL Server, MongoDB, Oracle |
+| Business systems | Azure DevOps, Dynamics 365, Workday |
+| Cloud & development | AWS, Git, GitHub, REST APIs |
+| Quality & design | Postman, test planning, accessibility validation, Figma |
+
+## Featured work
+
+### [HyreVibe — Career Management Platform](https://github.com/TheGroveWay/hyrevibe-job-platform)
+
+A full-stack application for organizing job applications and preparing tailored career documents. Built with React, Express and MongoDB, with JWT authentication and user-specific application management.
+
+### EduVia — School Management Platform
+
+An education technology project exploring school administration, attendance, grades and communication. Currently in development.
+
+## Professional experience
+
+- **Systems Analyst Co-op** — Enterprise business platforms, Azure DevOps tracking, software testing and data migration support.
+- **Privacy Office Co-op** — Privacy processes, documentation, research and project coordination.
+
+## Currently exploring
+
+- Data engineering and integration
+- AI agent development
+- Cloud application architecture
+- Scalable full-stack solutions
+
+---
+
+<div align="center">
+  <strong>Purpose-driven technology. Continuous learning. Meaningful impact.</strong>
+</div>
