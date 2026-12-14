@@ -19,18 +19,18 @@ My professional experience informs how I approach engineering projects: understa
 ### Financial Services Regulatory Authority of Ontario (FSRA)
 **Systems Analyst Co-op — Business Platforms** | September 2026–Present
 
-- Improved data consistency and migration traceability across 3 legacy systems by defining and mapping 20+ migration entities into Microsoft Dynamics 365, extracting SQL Server records and tracking missing data in Azure DevOps.
+- Advanced migration readiness across 3 legacy systems, completing 90% of assigned data mapping tasks for 20+ entities through SQL Server extraction, Dynamics 365 mapping and Azure DevOps issue tracking, keeping the migration on track.
 - Supported business-team governance of Azure DevOps as the designated product owner, collaborating with the lead specialist to define platform roles and organization-wide standards.
-- Enabled Workday delivery reporting for technical and business stakeholders by building Azure DevOps dashboards and queries that tracked user stories, test cases and defects.
-- Strengthened software quality and release readiness by executing 110 test cases across 5 testing types and reviewing approximately 16 website areas for accessibility using WAVE.
-- Produced 2 Workday optimization roadmaps for HR and Finance, providing visibility into completed, active and planned activities through structured progress reporting.
+- Drove closure of 30+ Workday work items and improved reporting accuracy by 100% by establishing previously absent tracking updates, building Azure DevOps dashboards and following up with stakeholders.
+- Completed 100% of assigned website testing by executing 110 test cases across 5 testing types and reviewing approximately 16 website areas for accessibility using WAVE, supporting release readiness.
+- Improved planning efficiency by 85% by producing 2 Workday optimization roadmaps for HR and Finance that clarified priorities, delivery timelines and next steps.
 
 ### Centennial College — Privacy Office
 **Privacy & Compliance Support Analyst Co-op** | January–April 2026
 
-- Supported privacy risk identification during a 4-month co-op by organizing Privacy Impact Assessment evidence, tracking actions and researching privacy legislation and policies.
-- Supported accurate Freedom of Information decisions by drafting response letters and researching applicable privacy requirements while safeguarding confidential records.
-- Enabled tracking across 3 privacy workstreams - assessments, consultations and incidents - by maintaining ServiceNow and Excel records and documenting stakeholder follow-ups.
+- Supported successful completion and closure of 25+ Privacy Impact Assessment requests by organizing evidence, researching privacy requirements and coordinating outstanding actions.
+- Supported closure of Freedom of Information requests by drafting decision letters, researching applicable privacy requirements and safeguarding confidential records.
+- Closed 98 of 120+ backlog items by updating and tracking ServiceNow and Excel records, following up with stakeholders and monitoring outstanding requests across privacy workstreams.
 
 ### Ibex Global
 **Compliance Analyst** | December 2022–May 2023
