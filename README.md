@@ -17,30 +17,32 @@ My professional experience informs how I approach engineering projects: understa
 ## Professional experience
 
 ### Financial Services Regulatory Authority of Ontario (FSRA)
-**Systems Analyst Co-op — Business Platforms** | September–December 2026
+**Systems Analyst Co-op — Business Platforms** | September 2026–Present
 
-- Support enterprise application delivery and lifecycle management using Azure DevOps Boards and Test Plans; create and track user stories, test cases, defects, dashboards and queries.
-- Serve as Azure DevOps product owner for the business team and contribute to research and standardization of platform roles and practices.
-- Support website refresh quality assurance through functional, negative, regression, user acceptance and production validation testing, including accessibility reviews using WAVE.
-- Contribute to migration of three legacy systems into Microsoft Dynamics 365 through entity definition, data mapping, SQL Server extraction, data validation and issue tracking.
-- Support Workday configuration, HR and finance optimization roadmaps, security group access reporting and cross-functional delivery coordination.
+- Supported consolidation of 3 legacy systems into Microsoft Dynamics 365 by defining entities, mapping fields, extracting SQL Server data and tracking discrepancies to improve migration traceability.
+- Strengthened Azure DevOps delivery oversight as product owner for the business team, collaborating on platform standards, roles and reporting practices.
+- Improved visibility into Workday delivery by creating and tracking user stories, test cases, defects, queries and dashboards for technical and business stakeholders.
+- Reviewed approximately 16 website areas using WAVE for accessibility; executed functional, negative, regression, UAT and production verification testing.
+- Supported 2 Workday optimization roadmaps (HR and Finance) through configuration, activity tracking and security group access reporting.
 
 ### Centennial College — Privacy Office
 **Privacy & Compliance Support Analyst Co-op** | January–April 2026
 
-- Supported privacy impact assessments, privacy research, compliance reviews and Freedom of Information documentation.
-- Maintained ServiceNow records and tracking tools; coordinated stakeholders, documented decisions and followed up on action items.
-- Contributed to privacy awareness, process improvement and organized reporting while handling confidential information responsibly.
+- Supported Privacy Impact Assessments by organizing evidence, tracking actions and researching privacy legislation and institutional policy to inform compliance reviews.
+- Prepared draft Freedom of Information decision correspondence while handling confidential records with discretion and attention to accuracy.
+- Improved visibility into privacy consultations, assessments and incidents through ServiceNow and Excel trackers, stakeholder follow-ups and action documentation.
 
 ### Ibex Global
 **Compliance Analyst** | December 2022–May 2023
 
-- Conducted compliance audits, supported policy adherence and coordinated cross-departmental resolution of operational issues.
+- Audited calls, accounts, tickets and transactions 4 days per week over a 6-month term to assess adherence to corporate compliance standards.
+- Identified policy deviations through compliance audits and supported corrective measures to strengthen operational quality.
+- Coordinated cross-departmental issue resolution and documented processes to support consistent follow-up and accountability.
 
 ## Education
 
 **Centennial College — Software Engineering Technology (Co-op)**  
-Ontario College Advanced Diploma | January 2025–expected December 2027
+Ontario College Advanced Diploma | January 2025–expected December 2027 | GPA: 4.0
 
 Relevant studies: software requirements, object-oriented programming, data structures and algorithms, database development, web and mobile application engineering, networking, software testing and quality assurance.
 
@@ -61,7 +63,7 @@ Relevant studies: software requirements, object-oriented programming, data struc
 | Project | Engineering focus | Status |
 |---|---|---|
 | [HyreVibe](https://github.com/TheGroveWay/hyrevibe-job-platform) · [Live prototype](https://hyrevibe.onrender.com/) | React, Express, MongoDB, REST APIs, authentication, CI | Hosted prototype; browser testing in progress |
-| [EduVia](https://github.com/TheGroveWay/EduVia) | Role-based K–12 administration, API design and responsive workflows | Functional local prototype; public repository |
+| [EduVia](https://github.com/TheGroveWay/EduVia) | Role-based K–12 administration for 6 user groups, API design and responsive workflows | Functional local prototype; public repository |
 | [AI Assistant Engineering Blueprint](https://github.com/TheGroveWay/ai-assistant-engineering-blueprint) | Requirements, proposed RAG and agent architecture, governance, evaluation and delivery planning | Research and design; implementation planned |
 
 ## Selected academic experience
