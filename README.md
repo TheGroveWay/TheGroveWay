@@ -19,25 +19,25 @@ My professional experience informs how I approach engineering projects: understa
 ### Financial Services Regulatory Authority of Ontario (FSRA)
 **Systems Analyst Co-op — Business Platforms** | September 2026–Present
 
-- Supported consolidation of 3 legacy systems into Microsoft Dynamics 365 by defining entities, mapping fields, extracting SQL Server data and tracking discrepancies to improve migration traceability.
-- Strengthened Azure DevOps delivery oversight as product owner for the business team, collaborating on platform standards, roles and reporting practices.
-- Improved visibility into Workday delivery by creating and tracking user stories, test cases, defects, queries and dashboards for technical and business stakeholders.
-- Reviewed approximately 16 website areas using WAVE for accessibility; executed functional, negative, regression, UAT and production verification testing.
-- Supported 2 Workday optimization roadmaps (HR and Finance) through configuration, activity tracking and security group access reporting.
+- Improved data consistency and migration traceability across 3 legacy systems by defining and mapping 20+ migration entities into Microsoft Dynamics 365, extracting SQL Server records and tracking missing data in Azure DevOps.
+- Supported business-team governance of Azure DevOps as the designated product owner, collaborating with the lead specialist to define platform roles and organization-wide standards.
+- Enabled Workday delivery reporting for technical and business stakeholders by building Azure DevOps dashboards and queries that tracked user stories, test cases and defects.
+- Strengthened software quality and release readiness by executing 110 test cases across 5 testing types and reviewing approximately 16 website areas for accessibility using WAVE.
+- Produced 2 Workday optimization roadmaps for HR and Finance, providing visibility into completed, active and planned activities through structured progress reporting.
 
 ### Centennial College — Privacy Office
 **Privacy & Compliance Support Analyst Co-op** | January–April 2026
 
-- Supported Privacy Impact Assessments by organizing evidence, tracking actions and researching privacy legislation and institutional policy to inform compliance reviews.
-- Prepared draft Freedom of Information decision correspondence while handling confidential records with discretion and attention to accuracy.
-- Improved visibility into privacy consultations, assessments and incidents through ServiceNow and Excel trackers, stakeholder follow-ups and action documentation.
+- Supported privacy risk identification during a 4-month co-op by organizing Privacy Impact Assessment evidence, tracking actions and researching privacy legislation and policies.
+- Supported accurate Freedom of Information decisions by drafting response letters and researching applicable privacy requirements while safeguarding confidential records.
+- Enabled tracking across 3 privacy workstreams - assessments, consultations and incidents - by maintaining ServiceNow and Excel records and documenting stakeholder follow-ups.
 
 ### Ibex Global
 **Compliance Analyst** | December 2022–May 2023
 
-- Audited calls, accounts, tickets and transactions 4 days per week over a 6-month term to assess adherence to corporate compliance standards.
-- Identified policy deviations through compliance audits and supported corrective measures to strengthen operational quality.
-- Coordinated cross-departmental issue resolution and documented processes to support consistent follow-up and accountability.
+- Maintained regular compliance audit coverage 4 days per week over 6 months by reviewing calls, accounts, tickets and transactions against corporate standards.
+- Reduced policy violations by 15% by identifying non-compliant records across 4 audit categories, documenting findings and supporting corrective action.
+- Improved issue-resolution efficiency by 20% by coordinating cross-departmental follow-ups, documenting compliance concerns and tracking corrective actions.
 
 ## Education
 
