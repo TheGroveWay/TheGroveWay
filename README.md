@@ -61,7 +61,7 @@ Relevant studies: software requirements, object-oriented programming, data struc
 | Project | Engineering focus | Status |
 |---|---|---|
 | [HyreVibe](https://github.com/TheGroveWay/hyrevibe-job-platform) · [Live prototype](https://hyrevibe.onrender.com/) | React, Express, MongoDB, REST APIs, authentication, CI | Hosted prototype; browser testing in progress |
-| EduVia | Role-based K–12 administration, API design and responsive workflows | Functional local prototype; private repository |
+| [EduVia](https://github.com/TheGroveWay/EduVia) | Role-based K–12 administration, API design and responsive workflows | Functional local prototype; public repository |
 | [AI Assistant Engineering Blueprint](https://github.com/TheGroveWay/ai-assistant-engineering-blueprint) | Requirements, proposed RAG and agent architecture, governance, evaluation and delivery planning | Research and design; implementation planned |
 
 ## Selected academic experience
